@@ -1,1 +1,0 @@
-You will find various usage examples for the **constraint violations** library here as soon as I find the time to write them.
